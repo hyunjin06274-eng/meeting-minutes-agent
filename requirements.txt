@@ -1,0 +1,18 @@
+# Microsoft Graph API / 인증
+msal>=1.28.0
+requests>=2.31.0
+
+# 환경 변수
+python-dotenv>=1.0.0
+
+# 오디오 녹음
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.24.0
+
+# OpenAI Whisper STT
+openai>=1.30.0
+
+# 화자 분리 (GPU 없이도 동작하나 CPU는 느림)
+pyannote.audio>=3.1.0
+torch>=2.0.0
